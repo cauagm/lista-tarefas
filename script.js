@@ -24,6 +24,7 @@ function atualizarLista() {
     listaTarefas.innerHTML = "";
     tarefas.forEach((tarefa, index) => {
         const li = document.createElement("li");
+        li.classList.add("aparecer");
         li.textContent = tarefa;
 
         const botaoRemover = document.createElement("button");
